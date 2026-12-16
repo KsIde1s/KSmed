@@ -44,7 +44,7 @@ Make sure Ollama is installed and running before starting the application.
 Installation
 1. Clone the repository
 bash
-git clone https://github.com/YOUR-USERNAME/MED-AI-Radiology.git
+git clone https://github.com/KsIde1s/MED-AI-Radiology.git 
 
 2. Enter the project directory
 bash
